@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.turbo/
+packages/*/src/**/*.js
+packages/*/src/**/*.js.map
+packages/*/src/**/*.d.ts
+packages/*/src/**/*.d.ts.map
+
+# Rust build artifacts
+packages/native-client-rust/target/
+packages/desktop/src-tauri/target/
+packages/desktop/src-tauri/binaries/
+packages/desktop/src-tauri/resources/
+packages/desktop/src-tauri/gen/
+
+# Lock files (large, not useful for context)
+pnpm-lock.yaml
+
+# Generated docs
+docs/.astro/
+docs/public/og-image.png
+docs/public/og/
+docs/src/content/docs/reference/cli.mdx
+docs/src/content/docs/reference/cli/
+docs/src/content/docs/reference/http.mdx
+docs/src/content/docs/reference/http/
+docs/src/content/docs/reference/calls-websocket.mdx
+docs/src/content/docs/reference/openclaw-tools.mdx
+docs/src/content/docs/reference/openclaw-config.mdx
+docs/src/content/docs/reference/rust-crates.mdx
+
+# Generated types
+packages/shared/src/native.generated.ts
+
+# Release artifacts
+artifacts/
+packages/cli/native-release.json
+packages/cli/native/
+deploy/native/secrets/
+
+# Desktop build outputs
+artifacts/desktop/
+
+# Local data / scratch
+.data/
+work/
+.codex-attachments/
+wechat_files/
+
+# Environment / secrets
+.env
+.env.local
+.envrc
+
+# OS files
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+screenshot.png
+
+# Devbox lock (large, not useful)
+devbox.lock
