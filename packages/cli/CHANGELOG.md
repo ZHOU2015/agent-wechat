@@ -1,5 +1,11 @@
 # @agent-wechat/cli
 
+## 4.1.0
+
+### Minor Changes
+
+- [#1021](https://github.com/thisnick/agent-wechat/pull/1021) [`536ea2d`](https://github.com/thisnick/agent-wechat/commit/536ea2d5a9c86f51570504c08e7c57a76ce9940d) Thanks [@thisnick](https://github.com/thisnick)! - Add `wechat-hub`, a Rust crate that starts the backend inside another Rust program. `start(options)` opens the data folder, serves the HTTP API on a loopback port and returns the address, the API token, `stopped()` and `shutdown()`. It isn't on crates.io: add it by Git at a release tag. `wx serve` now runs on the same crate, with no change in behavior.
+
 ## 4.0.0
 
 ### Major Changes
